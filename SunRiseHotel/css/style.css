@@ -1,0 +1,52 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f6f9; display: flex; }
+
+.sidebar {
+  width: 220px; min-height: 100vh; background: #e67e22; color: #fff; padding: 20px;
+}
+.sidebar h2 { margin-bottom: 25px; }
+.sidebar a {
+  display: block; color: #fff; text-decoration: none;
+  padding: 10px; border-radius: 5px; margin-bottom: 5px;
+}
+.sidebar a:hover { background: #d35400; }
+.sidebar .logout { margin-top: 30px; background: #c0392b; }
+
+.content { flex: 1; padding: 30px; }
+h1 { margin-bottom: 20px; color: #333; }
+
+.card {
+  background: #fff; padding: 20px; border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-bottom: 25px;
+}
+.kartu-wrap { display: flex; gap: 20px; flex-wrap: wrap; }
+.kartu {
+  flex: 1; min-width: 180px; background: #fff; padding: 20px;
+  border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.kartu h2 { color: #e67e22; margin-top: 10px; }
+
+form label { display: block; margin-top: 10px; font-weight: bold; }
+input, select, textarea {
+  width: 100%; padding: 8px; margin-top: 4px;
+  border: 1px solid #ccc; border-radius: 4px;
+}
+button, .btn {
+  margin-top: 15px; padding: 9px 16px; border: none; border-radius: 4px;
+  background: #e67e22; color: #fff; cursor: pointer; text-decoration: none;
+  display: inline-block;
+}
+button:hover, .btn:hover { background: #d35400; }
+.btn-merah { background: #c0392b; }
+.btn-hijau { background: #27ae60; }
+.btn-biru  { background: #2980b9; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; font-size: 14px; }
+th { background: #e67e22; color: #fff; }
+
+.alert {
+  padding: 12px; border-radius: 5px; margin-bottom: 15px;
+  background: #d4edda; color: #155724;
+}
+.alert-error { background: #f8d7da; color: #721c24; }
